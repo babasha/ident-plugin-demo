@@ -1,0 +1,299 @@
+/**
+ * IDENT Booking Widget Styles
+ * @copyright 2024 Egor. All Rights Reserved.
+ * @license Proprietary - see LICENSE file
+ */
+
+/* IDENT Booking Widget */
+.ident-widget {
+    max-width: 500px;
+    margin: 0 auto;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.ident-widget-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #1a1a2e;
+}
+
+.ident-step {
+    display: none;
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.ident-step.active {
+    display: block;
+}
+
+.ident-step-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+.ident-step-num {
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, #00A8E8 0%, #00D4AA 100%);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.ident-back {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #00A8E8;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.ident-back:hover {
+    text-decoration: underline;
+}
+
+/* Doctors */
+.ident-doctors {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ident-doctor {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.ident-doctor:hover {
+    border-color: #00A8E8;
+    background: #f8fcff;
+}
+
+.ident-doctor.selected {
+    border-color: #00A8E8;
+    background: linear-gradient(135deg, rgba(0,168,232,0.1) 0%, rgba(0,212,170,0.1) 100%);
+}
+
+.ident-doctor-avatar {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    overflow: hidden;
+}
+
+.ident-doctor-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ident-doctor-name {
+    font-weight: 600;
+    color: #1a1a2e;
+}
+
+.ident-doctor-spec {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Slots */
+.ident-slots {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.ident-date-group {
+    margin-bottom: 20px;
+}
+
+.ident-date-title {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.ident-time-slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ident-slot {
+    padding: 10px 16px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.ident-slot:hover {
+    border-color: #00A8E8;
+    background: #f8fcff;
+}
+
+.ident-slot.selected {
+    border-color: #00A8E8;
+    background: #00A8E8;
+    color: #fff;
+}
+
+/* Selected info */
+.ident-doctor-selected,
+.ident-slot-selected {
+    background: linear-gradient(135deg, rgba(0,168,232,0.1) 0%, rgba(0,212,170,0.1) 100%);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.ident-doctor-selected strong,
+.ident-slot-selected strong {
+    color: #00A8E8;
+}
+
+/* Form */
+#ident-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#ident-form input {
+    padding: 14px 16px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: border-color 0.2s;
+}
+
+#ident-form input:focus {
+    outline: none;
+    border-color: #00A8E8;
+}
+
+.ident-btn {
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #00A8E8 0%, #00D4AA 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ident-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,168,232,0.4);
+}
+
+.ident-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Success */
+.ident-success {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.ident-success-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #00D4AA 0%, #00A8E8 100%);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 20px;
+}
+
+.ident-success h4 {
+    font-size: 22px;
+    color: #1a1a2e;
+    margin-bottom: 15px;
+}
+
+#ident-result {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.ident-success p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Utilities */
+.ident-loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+.ident-notice {
+    background: #fff3cd;
+    color: #856404;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.ident-no-slots {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .ident-step {
+        padding: 20px 15px;
+    }
+
+    .ident-slot {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}

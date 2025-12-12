@@ -1,0 +1,142 @@
+/* IDENT Booking Form Styles */
+.ident-booking-form-wrapper {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.ident-booking-form {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.ident-booking-form h3 {
+    margin: 0 0 25px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #1a1a2e;
+    text-align: center;
+}
+
+.ident-form-group {
+    margin-bottom: 15px;
+}
+
+.ident-form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.ident-form-half {
+    flex: 1;
+}
+
+.ident-booking-form input,
+.ident-booking-form select,
+.ident-booking-form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background: #fff;
+}
+
+.ident-booking-form input:focus,
+.ident-booking-form select:focus,
+.ident-booking-form textarea:focus {
+    outline: none;
+    border-color: #00A8E8;
+    box-shadow: 0 0 0 3px rgba(0, 168, 232, 0.1);
+}
+
+.ident-booking-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.ident-submit-btn {
+    width: 100%;
+    padding: 16px 28px;
+    background: linear-gradient(135deg, #00A8E8 0%, #00D4AA 100%);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-top: 10px;
+}
+
+.ident-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 168, 232, 0.4);
+}
+
+.ident-submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.ident-form-message {
+    margin-top: 15px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    text-align: center;
+    display: none;
+}
+
+.ident-form-message.success {
+    display: block;
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.ident-form-message.error {
+    display: block;
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Loader */
+.ident-submit-btn.loading {
+    position: relative;
+    color: transparent;
+}
+
+.ident-submit-btn.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: ident-spin 0.8s linear infinite;
+}
+
+@keyframes ident-spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .ident-form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .ident-booking-form {
+        padding: 20px;
+    }
+}
